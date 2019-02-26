@@ -84,6 +84,8 @@ Alternatively you can also create a copy of `spaceline-spacemacs-theme`
 (or one of the other "themes") and then edit and call that.  Once you
 have done that, please post it here to save others the work.
 
+* More info at https://github.com/TheBB/spaceline/issues/193
+
 ### [Doom-Modeline](https://github.com/seagle0128/doom-modeline)
 
 It is compatible out of the box.
