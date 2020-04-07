@@ -70,7 +70,7 @@ stopped using Smart-mode-line, but not before opening a few issues:
 
 It is not compatible out of the box.
 
-For `powerline-default-theme`, the following minimal setup appears to work:
+For `powerline-default-theme`, the following minimal setup appears to work for the display:
 
 ```lisp
 (defpowerline powerline-major-mode "")
@@ -82,11 +82,13 @@ For `powerline-center-theme`, the same setup almost works, some loose delimiters
 
 For `powerline-vim-theme`, the same setup works, but one might want to tweak the delimiters used by `minions`.
 
+Mouse-support is not perfect: minor modes cannot be toggled, and the tooltips are broken.
+
 This setup _does not work_ with `powerline-center-evil-theme`, it results in an empty mode line.
 
 For the sake of being exhaustive, `powerline-nano-theme` works out of the box because it does not feature the modes.
 
-For non-supported themes, please manipulate `mode-line-format` as described above.
+For better support, please manipulate `mode-line-format` as described above.
 Alternatively you can also create a copy of `powerline-default-theme`
 (or one of the other "themes") and then edit and call that.  Once you
 have done that, please post it here to save others the work.
