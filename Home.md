@@ -70,10 +70,27 @@ stopped using Smart-mode-line, but not before opening a few issues:
 
 It is not compatible out of the box.
 
-Please manipulate `mode-line-format` as described above.
+For `powerline-default-theme`, the following minimal setup appears to work:
+
+```lisp
+(defpowerline powerline-major-mode "")
+(defpowerline powerline-process "")
+(defpowerline powerline-minor-modes minions-mode-line-modes)
+```
+
+For `powerline-center-theme`, the same setup almost works, some loose delimiters remain here and there.
+
+For `powerline-vim-theme`, the same setup works, but one might want to tweak the delimiters used by `minions`.
+
+This setup _does not work_ with `powerline-center-evil-theme`, it results in an empty mode line.
+
+For the sake of being exhaustive, `powerline-nano-theme` works out of the box because it does not feature the modes.
+
+For non-supported themes, please manipulate `mode-line-format` as described above.
 Alternatively you can also create a copy of `powerline-default-theme`
 (or one of the other "themes") and then edit and call that.  Once you
 have done that, please post it here to save others the work.
+
 
 ### [Spaceline](https://github.com/TheBB/spaceline)
 
