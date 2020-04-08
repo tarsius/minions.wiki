@@ -82,8 +82,6 @@ For `powerline-center-theme`, the same setup almost works, some loose delimiters
 
 For `powerline-vim-theme`, the same setup works, but one might want to tweak the delimiters used by `minions`.
 
-Mouse-support is not perfect: minor modes cannot be toggled, and the tooltips are broken.
-
 This setup _does not work_ with `powerline-center-evil-theme`, it results in an empty mode line.
 
 For the sake of being exhaustive, `powerline-nano-theme` works out of the box because it does not feature the modes.
