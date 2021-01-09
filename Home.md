@@ -10,13 +10,13 @@ Compatibility with other mode line packages
 
 "Mode line related packages" can be roughly divided into two groups:
 
-- Packages that make modest changes to the mode line, adding or
-  replacing one or very few elements.
-- Packages that take full control of the mode line, replacing pretty
-  much everything.
+1. Packages that make modest changes to the mode line, adding or
+   replacing one or very few elements.
+2. Packages that take full control of the mode line, replacing pretty
+   much everything.
 
-Minions (like the other mode line related that I have written) falls
-into the first category and it should work well with most other
+Minions (like the other mode line related packages that I have written)
+falls into the first category and it should work well with most other
 packages that also fall into the same category, but it might not be
 compatible with packages in the second category.
 
