@@ -103,6 +103,12 @@ have done that, please post it here to save others the work.
 
 * More info at https://github.com/TheBB/spaceline/issues/193
 
+### [Telephone-Line](https://github.com/dbordak/telephone-line)
+
+A `minions` segment is provided, but it appears that that is broken.
+
+* More info at https://github.com/tarsius/minions/pull/32
+
 ### [Doom-Modeline](https://github.com/seagle0128/doom-modeline)
 
 It is compatible out of the box.
