@@ -1,5 +1,8 @@
 In most cases using this package is as easy as:
 
+Configuration
+=============
+
 ```lisp
 (use-package minions
   :config (minions-mode 1))
