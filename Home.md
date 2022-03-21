@@ -1,7 +1,7 @@
-In most cases using this package is as easy as:
-
 Configuration
 =============
+
+In most cases using this package is as easy as:
 
 ```lisp
 (use-package minions
