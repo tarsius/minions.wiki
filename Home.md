@@ -115,3 +115,10 @@ It is compatible out of the box.
 
 * Since https://github.com/seagle0128/doom-modeline/issues/70
 
+Compatibility with Custom
+-------------------------
+
+`mode-line-format` is one of those variables that should not be modified using Custom.
+
+See https://github.com/tarsius/minions/issues/33.
+
