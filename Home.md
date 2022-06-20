@@ -1,3 +1,5 @@
+A lot of the information below is also relevant for my other mode-line packages, so I sometimes link here when a user is having problems with one of those packages, without restating the information from the first two thirds of of this sentence.
+
 Configuration
 =============
 
